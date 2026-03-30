@@ -1,0 +1,2 @@
+# cobblemon-disgra-a
+legal
